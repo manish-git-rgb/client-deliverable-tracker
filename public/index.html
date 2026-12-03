@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer | Deliverable Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="developer.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Client Deliverable Review Tracker</h1>
+
+        <nav>
+            <a href="index.html" class="active">Developer</a>
+            <a href="reviewer.html">Reviewer</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Submit a Project</h2>
+
+            <form id="submissionForm">
+
+                <label for="title">Project Title</label>
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Enter project title"
+                    required
+                >
+
+                <label for="repository_url">GitHub Repository URL</label>
+                <input
+                    type="url"
+                    id="repository_url"
+                    placeholder="https://github.com/username/repository"
+                    required
+                >
+
+                <label for="summary">Project Summary</label>
+                <textarea
+                    id="summary"
+                    rows="4"
+                    placeholder="Enter a short project summary"
+                    required
+                ></textarea>
+
+                <button type="submit">Submit Project</button>
+
+            </form>
+
+            <p id="message" role="status"></p>
+        </section>
+
+        <section class="card">
+            <h2>Project Submissions</h2>
+
+            <div id="submissionList">
+                Loading submissions...
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

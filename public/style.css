@@ -1,0 +1,250 @@
+/* General styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header and navigation */
+
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 24px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 16px;
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #334155;
+}
+
+nav a.active {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Main layout */
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Section cards */
+
+.card {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: #1e293b;
+}
+
+/* Forms */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+    background-color: white;
+    color: #333;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid #2563eb;
+    outline-offset: 1px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Buttons */
+
+button {
+    align-self: flex-start;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 11px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Submission list */
+
+#submissionList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.submission {
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    border-radius: 6px;
+    padding: 20px;
+    overflow-wrap: anywhere;
+}
+
+.submission h3 {
+    margin: 0 0 8px;
+    color: #1e293b;
+    font-size: 18px;
+}
+
+.submission p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.submission a {
+    color: #2563eb;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.submission a:hover {
+    text-decoration: underline;
+}
+
+/* Status badges */
+
+.status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pending {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.approved {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.changes-requested {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Reviewer form */
+
+.submission form {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 16px;
+    margin-top: 16px;
+}
+
+/* Success and error messages */
+
+#message:empty {
+    display: none;
+}
+
+.success,
+.error {
+    padding: 10px 14px;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.success {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    .container {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .submission {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
